@@ -1,8 +1,23 @@
 # Vamo
 
-**vamo** ("let's go" in Brazilian Portuguese) is a DRY REST client wrapper built on top of [deboa](https://crates.io/crates/deboa).
+[![Crates.io downloads](https://img.shields.io/crates/d/vamo)](https://crates.io/crates/vamo) [![crates.io](https://img.shields.io/crates/v/vamo?style=flat-square)](https://crates.io/crates/vamo) [![Build Status](https://github.com/deboa-client/vamo/actions/workflows/rust.yml/badge.svg?event=push)](https://github.com/deboa-client/vamo/actions/workflows/rust.yml) ![Crates.io MSRV](https://img.shields.io/crates/msrv/vamo) [![Documentation](https://docs.rs/vamo/badge.svg)](https://docs.rs/vamo/latest/vamo) [![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/deboa-client/vamo/blob/main/LICENSE.md) [![codecov](https://codecov.io/gh/deboa-client/vamo/graph/badge.svg?token=T0HSBAPVSI)](https://codecov.io/gh/deboa-client/vamo)
+
+**vamo** ("Let's go" in portuguese) is a rest wrapper for deboa. Vamo is a key part of the deboa ecosystem, allowing bora macro to generate api clients.
+
+## Features
+
+- all deboa features
+- set base url only once, change it when needed
+- request data only by specifying path
+- resource trait to make requests using any struct (experimental)
 
 ## Install
+
+Either run from command line:
+
+`cargo add vamo deboa-smol`
+
+Or add to your `Cargo.toml`:
 
 ```toml
 vamo = "0.0.1"
@@ -21,17 +36,9 @@ let response = vamo
     .await?;
 ```
 
-## Subcrates
+## Contributing
 
-### [vamo](https://github.com/deboa-client/vamo/tree/main/vamo)
-
-Nice wrapper on top of deboa for dry rest client. Set base url once
-and use it for all requests.
-
-### [vamo-macros](https://github.com/deboa-client/vamo/tree/main/vamo-macros)
-
-Vamo macros is a collection of macros to make possible use structs as resources to be sent over vamo as client.
-It is also the new home of bora macro.
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
 ## License
 
@@ -44,6 +51,6 @@ Licensed under either of
 
 at your option.
 
-## Author
+## Authors
 
-Rogerio Pereira Araujo <rogerio.araujo@gmail.com>
+- [Rogerio Pereira Araújo](https://github.com/ararog)
