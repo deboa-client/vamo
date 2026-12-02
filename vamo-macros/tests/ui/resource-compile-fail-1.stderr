@@ -1,7 +1,0 @@
-error: proc-macro derive panicked
- --> tests/ui/resource-compile-fail-1.rs:4:41
-  |
-4 | #[derive(Debug, Serialize, Deserialize, Resource)]
-  |                                         ^^^^^^^^
-  |
-  = help: message: rid is required
