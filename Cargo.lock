@@ -155,9 +155,9 @@ dependencies = [
 
 [[package]]
 name = "deboa"
-version = "0.1.7"
+version = "0.1.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ff7b9c120d1dd61219cd58d6e31299dcb2bc7142279801bdae9c1290b9ece77b"
+checksum = "8ae39b574d67f2606d8ba1f23fac45ffb2e241ed2fa42aeea76fae06c4ed9bc3"
 dependencies = [
  "async-lock",
  "base64",
@@ -170,6 +170,7 @@ dependencies = [
  "log",
  "regex",
  "serde",
+ "smallvec",
  "tackle",
  "thiserror 2.0.21",
  "url",
@@ -178,9 +179,9 @@ dependencies = [
 
 [[package]]
 name = "deboa-extras"
-version = "0.1.1"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "31d35b6cecc6e15cd74af8989f2373ee22ad98890ee0016634616ab7111c3002"
+checksum = "6c99a4a25fae1a2e30395bd7f0a93f74dc4386acdf39da582a27f27f4d2aa119"
 dependencies = [
  "bytes",
  "deboa",
