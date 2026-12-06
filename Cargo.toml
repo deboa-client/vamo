@@ -20,9 +20,9 @@ default = [
 json = ["deboa-extras/json"]
 
 [dependencies]
-deboa = { version = "0.1.5" }
+deboa = { version = "0.1.7" }
 deboa-extras = { version  = "0.1.1" }
-http = "1.5.0"
+http = "1.6.0"
 serde = "1.0.228"
 url = "2.5"
 
